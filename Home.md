@@ -7,12 +7,12 @@ Reccomended image size: 2500px  x 1600px or larger.
 ## Standard Image Sizes
 
 **Base Sizes:**
-- `Base Image Height` = 60%
+- Base Image Height = 60%
 - Base Portrait Height = 45%
 - Base Landscape Width = 100%;
 
 **Single Landscape:**
-- Width = `Base Landscape Width`
+- Width = Base Landscape Width
 
 **Portrait and Landscape (w/ 1% margin):**
 - Landscape Width = 68.2771855%
