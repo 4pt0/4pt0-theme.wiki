@@ -7,25 +7,36 @@ Reccomended image size: 2500px  x 1600px or larger.
 ## Standard Image Sizes
 
 **Base Sizes:**
-- Landscape Width = 100%
-- Portrait Width = 45%
-- Image Height = 60%
+- Base Image Height = 60%
+- Base Portrait Height = 45%
+- `Base Landscape Width` = 100%;
 
-**Portrait and Landscape Sizes:**
-- Margin = 1%
+**Single Landscape:**
+- Width = `Base Landscape Width`
+
+**Portrait and Landscape (w/ 1% margin):**
+- Landscape Width = 68.2771855%
+- Portrait Width = 30.7228145%
 - Landscape and Portrait Height = 41.095890411%
 
-**Sizes of Item in Three Column Grid**
-- Right Margin (first two items): 1.5%
-- Width = 32.33333333333%
+**Mosaic (w/ 1% margin between items):**
+- Square Width = 37.3887267%
+- Landscape Width = 61.6112733%
+- Item Height: 37.26708%
 
-**Item in Two Column Grid**## 
-- Right Margin (first Item): 2%
-- Width = 49%
+**Three Column Grid (w/ 1% margin between landscapes):**
+- Landscape Bottom Margin: 1%
+- Landscape Width = 32.66666667%
+- Landscape Height = 20%
+
+**Two Column Grid (w/ 1% margin between landscapes):**
+- Landscape Bottom Margin: 1%
+- Landscape Width = 49.5%
+- Landscape Height = 30%
 
 ## Defining Height of a Row of Images
 
-Whenever we’re trying to find the height of multiple items within a row, we use our *Golden Image Sizing Ratio* ([@ebertucc](https://github.com/ebertucc) created the ratio):
+Whenever we’re trying to find the height of multiple items within a row, we use our *Golden Image Sizing Ratio* (created by [@ebertucc](https://github.com/ebertucc)):
 
 **(100 / `Total Length of All Items` ) * `Base Image Height` = `New Height`**
 
