@@ -23,7 +23,7 @@ Reccomended image size: 2500px  x 1600px or larger.
 
 ## Defining Height of a Row of Images
 
-Whenever we’re trying to find the height of multiple items within a row, we use our *Golden Image Sizing Ratio* ( [@ebertucc](https://github.com/ebertucc) figured the ratio):
+Whenever we’re trying to find the height of multiple items within a row, we use our *Golden Image Sizing Ratio* ([@ebertucc](https://github.com/ebertucc) figured the ratio):
 
 **(100 / `Total Length of All Items` ) * `Base Image Height` = `New Height`**
 
