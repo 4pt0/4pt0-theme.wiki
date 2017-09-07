@@ -1,4 +1,4 @@
-#Image Specifications
+# Image Specifications
 
 This theme is retina-ready and all our images responsively resize to different displays.
 
